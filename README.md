@@ -16,9 +16,9 @@
 
 # 🌐 Live Demo
 
-🔗 **https://kishorekannan93.github.io/cakes-and-bakes/**
+🔗 **https://kishorekannan93.github.io/cakesandbacks/**
 
-> *(Replace with your actual deployed URL if different.)*
+
 
 ---
 
